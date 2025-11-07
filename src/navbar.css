@@ -1,0 +1,15 @@
+.navbar {
+      background-color: #20232A;
+      padding: 10px 20px;
+      display: flex;
+
+      align-items: flex-start;
+      color: #61DAFB;
+}
+
+nav p {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0;
+      padding-left: 10px;
+}
